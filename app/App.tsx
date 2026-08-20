@@ -16,6 +16,7 @@ import { Bounce, ToastContainer } from "react-toastify";
 import { NavBarPc } from "./components/Navbar/NavBarPc";
 import { NavBarMobile } from "./components/Navbar/NavBarMobile";
 import { SettingsModal } from "./components/SettingsModal/SettingsModal";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -55,6 +56,7 @@ export const App = (props) => {
         className={`${inter.className} overflow-x-hidden dark:bg-[#0d1117] dark:text-white h-screen flex justify-center items-center`}
       >
         <Spinner />
+        <SpeedInsights />
       </body>
     );
   }
@@ -65,6 +67,7 @@ export const App = (props) => {
         className={`${inter.className} overflow-x-hidden dark:bg-[#0d1117] dark:text-white h-screen flex justify-center items-center`}
       >
         <Spinner />
+        <SpeedInsights />
       </body>
     );
   }
@@ -132,6 +135,7 @@ export const App = (props) => {
         isOpen={isSettingModalOpen}
         setIsOpen={setIsSettingModalOpen}
       />
+      <SpeedInsights />
     </body>
   );
 };
